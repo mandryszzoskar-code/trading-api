@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: trading-system
+
+amazon:
+  dynamodb:
+    endpoint: http://localhost:8000
+    region: us-east-1
+
+aws:
+  access-key-id: local
+  secret-access-key: local
+
+trading:
+  price-simulation:
+    enabled: true
+    interval-ms: 60000

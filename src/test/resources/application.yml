@@ -1,0 +1,4 @@
+# Test profile - disable price simulation to avoid scheduler in unit tests
+trading:
+  price-simulation:
+    enabled: false
